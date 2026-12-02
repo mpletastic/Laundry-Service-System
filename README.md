@@ -52,10 +52,6 @@ python test_backend.py
 
 The database file `laundry_service.db` is created automatically on first run.
 
-## Team
-
-- Add your members here
-
 ## License
 
 MIT
